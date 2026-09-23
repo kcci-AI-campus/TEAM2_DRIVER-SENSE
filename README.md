@@ -114,7 +114,7 @@ NORMAL 상태 복귀
 
 ---
 
-# 📅 Development Log | 개발 진행 기록
+# 📅 Development Log | [개발 진행 기록](./daily/readme.md)
 
 ## Day 1 - 2026.09.21
 
