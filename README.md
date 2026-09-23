@@ -114,7 +114,7 @@ NORMAL 상태 복귀
 
 ---
 
-# 📅 Development Log (./daily/driver_drowsiness_project_development_history_v2.md)
+# 📅 [Development Log](./daily/driver_drowsiness_project_development_history_v2.md)
 
 # 👥 Team Role Summary | 최종 역할 정리
 
