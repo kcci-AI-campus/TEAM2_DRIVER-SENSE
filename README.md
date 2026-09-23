@@ -4,7 +4,16 @@ Raspberry Pi와 카메라를 활용하여 운전자의 상태를 실시간으로
 
 ### 👥 Team Introduction | 팀 소개
 
-**TEAM 2**는 영상 처리와 Raspberry Pi GPIO 제어를 결합하여 운전자의 상태를 감지하고 위험 상황을 알려주는 졸음운전 방지 시스템을 제작하였습니다.
+**TEAM 2 DRIVER-SENSE**
+
+| 역할                  | 이름   |     |
+| ------------------- | ---- | --- |
+| 👑 **Team Leader    | 팀장** | 김동민 |
+| 👨‍💻 **Team Member | 팀원** | 곽지균 |
+| 👨‍💻 **Team Member | 팀원** | 김동욱 |
+| 👨‍💻 **Team Member | 팀원** | 김동은 |
+
+TEAM 2는 영상 처리와 Raspberry Pi GPIO 제어를 결합하여 운전자의 상태를 실시간으로 감지하고, 졸음 및 주의 분산 상황을 경고하는 **Driver Monitoring System(DMS)**을 구현하는 것을 목표로 프로젝트를 진행하였습니다.
 
 ### ✨ Main Features | 주요 기능
 
