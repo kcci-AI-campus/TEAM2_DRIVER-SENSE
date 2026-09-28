@@ -11,17 +11,17 @@ Raspberry Pi와 웹캠을 활용하여 운전자의 상태를 실시간으로 �
 
 | 구분 | 내용 |
 |:---:|---|
-| 01 | [👥 팀 소개](#team-introduction--팀-소개) |
-| 02 | [✨ 주요 기능](#main-features--주요-기능) |
-| 03 | [💻 개발 환경](#사용-프로그램-및-개발-환경) |
-| 04 | [🔩 준비물](#준비물) |
-| 05 | [🚦 운전자 상태](#운전자-상태) |
-| 06 | [🔄 시스템 동작 과정](#시스템-동작-과정) |
+| 01 | [👥 팀 소개](./section/Team%20Introduction.md) |
+| 02 | [✨ 주요 기능](./section/Key%20Features.md) |
+| 03 | [💻 개발 환경](./section/Development%20Environment.md) |
+| 04 | [🔩 준비물](./section/Materials.md) |
+| 05 | [🚦 운전자 상태](./section/Driver%20Status.md) |
+| 06 | [🔄 시스템 동작 과정](./section/System%20Workflow.md) |
 | 07 | [📅 개발 이력](./daily/driver_drowsiness_project_development_history_v2.md) |
-| 08 | [👥 팀원별 최종 역할](#team-role-summary--최종-역할-정리) |
-| 09 | [🔌 GPIO 구성](#gpio-구성) |
-| 10 | [⚠️ 현재 개선 사항](#현재-개선-사항) |
-| 11 | [🎯 프로젝트 목표](#project-objective--프로젝트-목표) |
+| 08 | [👥 팀원별 최종 역할](./section/Team%20Roles.md) |
+| 09 | [🔌 GPIO 구성](./section/GPIO%20Configuration.md) |
+| 10 | [⚠️ 현재 개선 사항](./section/Current%20Limitations.md) |
+| 11 | [🎯 프로젝트 목표](./section/Project%20Goals.md) |
 
 ## 👥 Team Introduction | 팀 소개
 
@@ -135,7 +135,7 @@ NORMAL 상태 복귀
 
 ---
 
-# 📅 Development Log | [개발 이력](./daily/driver_drowsiness_project_development_history_v2.md)
+# 📅 Development Log | 개발 이력
 
 ## 👥 Team Role Summary | 팀 역할 정리
 
