@@ -1,6 +1,6 @@
 # 🚗 TEAM_2_DRIVER-SENSE
 
-[DRIVER-SENSE 실행 화면](C:\work\TEAM2_DRIVER-SENSE\face.png)
+# ![DRIVER-SENSE 실행 화면](./face.png)
 
 Raspberry Pi와 웹캠을 활용하여 운전자의 상태를 실시간으로 분석하고, 졸음 및 주의이탈 상황을 감지하여 운전자에게 경고하는 **운전자 상태 감지 시스템**입니다.
 
