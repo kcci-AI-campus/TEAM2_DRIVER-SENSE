@@ -154,7 +154,7 @@
 
 ---
 
-## 🔄 System Workflow | ![시스템 동작 과정](./image/state%20diagram.png)
+## 🔄 System Workflow | 시스템 동작 과정 ![시스템 동작 과정](./image/state%20diagram.png)
 
 | 단계 | 처리 과정 | 주요 내용 |
 |:---:|---|---|
