@@ -4,7 +4,7 @@
 > **Detect the Driver. Analyze the Condition. Prevent the Danger.**  
 > 운전자를 감지하고, 상태를 분석하고, 위험을 예방한다.
 
-![DRIVER-SENSE 실행 화면](./image/face.png)
+![DRIVER-SENSE 실행 화면](./image/face2.png)
 
 ## 📌 Project Overview | 프로젝트 소개
 
