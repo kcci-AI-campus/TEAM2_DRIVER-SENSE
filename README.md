@@ -19,7 +19,7 @@
 | **프로젝트명** | DRIVER-SENSE |
 | **개발팀** | TEAM 2 · 김동민, 곽지균, 김동욱, 김동은 |
 | **개발 플랫폼** | Raspberry Pi · Webcam |
-| **주요 기술** | Python · OpenCV · NumPy · GPIO |
+| **주요 기술** | Python · OpenCV · MediaPipe · GPIO |
 | **핵심 기능** | 운전자 행동 분석 · 졸음 및 주의이탈 감지 · LED 경고 · 버튼 초기화 |
 | **개발 방향** | 사용자별 기준값 보정과 복합 행동 분석을 통한 상태 판단 |
 
